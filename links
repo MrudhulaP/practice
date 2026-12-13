@@ -3,3 +3,11 @@ https://chatgpt.com/share/6b1eb1f1-3d2c-83ee-8df8-9bd86f15043b
 
 12.Odata service
 https://chatgpt.com/share/6b1eb6c1-386c-83ec-aba3-ffdae92a5c98
+
+13 customer segmentation page 58
+SELECT SCHEMA_NAME, FUNCTION_NAME, FUNCTION_TYPE
+FROM "SYS"."FUNCTIONS"
+WHERE UPPER(FUNCTION_NAME) LIKE '%CUSTOMER_SEGMENTATION%'
+   OR SCHEMA_NAME IN ('GBI_5523', '_SYS_BIC', 'SYS_BIC');
+
+14 
