@@ -13,3 +13,16 @@ WHERE UPPER(FUNCTION_NAME) LIKE '%CUSTOMER_SEGMENTATION%'
 14 cal view to retrieve page 59
 
 
+11. Create a Calculation View for PRODUCT, CUSTOMER and SALES
+12. Create OData Service using calculation views
+13. Create a Table Function for customer segmentation.
+14. Create a calculation view using table function to retrieve all the customers who
+bought a specific product in last two months.
+15. Perform forecasting of sales revenue for next year using triple exponential
+smoothing.
+16. Configure a Remote Source and create a Virtual Table using Smart Data Access for
+PRODUCT, CUSTOMER and SALES tables.
+17. Create, configure and execute Flow graphs to populate the data into PRODUCT,
+CUSTOMER and SALES tables.
+18. Create and run ETL Replication task to get fetch the Latitudes and Longitudes of
+customers.
